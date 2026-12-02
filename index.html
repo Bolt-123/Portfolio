@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porfolio</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div id="navi">
+        <nav>
+            <a href="#" class="logo">Ramadan.</a>
+            <div class="links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#journey">Journey</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+        </div>
+    </header>
+<section id="hero">
+    <img src="Ramadan.jpg" alt="">
+    <h3>Hi, I'm <span>Ramadan Adesoye</span></h3>
+    <p>I'm a machine Learning Engineer from Nigeria</p>
+    <button onclick="myWork()" id="work">View my Work</button>
+</section>
+<section id="about">
+    <h1>About Me</h1>
+    <p>I'm a Machine Learning Engineer from Nigeria. I love working with data, building models, solving real problems with ML</p>
+</section>
+<section id="skills">
+    <h2>My Skills</h2>
+    <p>Python, Pandas, Numpy, Scikit-learn, CNNs, HTML, CSS, Javascript</p>
+</section>
+<section id="journey">
+    <h2>My Journey</h2>
+    <p><b>2024-Present:</b> Learning Frontend + ML, building projects</p>
+    <p><b>2026:</b> ATF AI Challenge - Building with LLMs & AI</p>
+    <P><b>Now:</b> Building my portfolio and applying for ML roles</P>
+</section>
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="project">
+        <h3>Image Classification with CNN, MobileNET, VGG, DenseNET, ResNET</h3>
+        <p>Built  several CNN models to classify images using Pyhton and Deep Learning while comparing their prediction accuracies and other various classification metrics.</p>
+    </div>
+    <div class="project">
+        <h3>House Price Prediction</h3>
+        <p>Used regression, Pandas and Scikit-Learn to predict prices.</p>
+    </div>
+    <div class="project">
+        <h3>Digital Twin Project</h3>
+        <p>Worked with real data and AI to build a Digital Twin system.</p>
+    </div>
+</section>
+<section id="contact">
+    <form id="contactForm">
+        <h2>Contact Me</h2>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea name="" id="" placeholder="Your Message"></textarea>
+        <button onclick="sendMessage()" id="submit" type="button">Send Message</button>
+        </form>
+</section>
+<script src="index.js"></script>
+</body>
+</html>
